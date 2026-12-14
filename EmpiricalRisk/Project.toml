@@ -1,0 +1,10 @@
+name = "EmpiricalRisk"
+uuid = "c5f4b371-348c-4c6a-86d8-b50836187678"
+version = "0.1.0"
+authors = ["Anikaith Bhardwaj <anikaithbhardwaj@gmail.com>"]
+
+[deps]
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+
+[compat]
+StatsBase = "0.34.14"
