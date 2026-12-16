@@ -1,5 +1,16 @@
 module EmpiricalRisk
 
+# External & stdlib dependenices
+using LinerAlgebra
+using Statistics
+using StatsBase
+
+# Public API exports
+export EmpiricalProfile
+
+# Internal source files
+include("types.jl")
+
 """
     hello(who::String)
 
