@@ -1,28 +1,25 @@
 module EmpiricalRisk
 
-# External & stdlib dependenices
-using LinerAlgebra
+# Standard library dependencies
+using LinearAlgebra
 using Statistics
-using StatsBase
 
 # Public API exports
-export EmpiricalProfile
+export EmpiricalProfile,
+       AbstractKernel,
+       GaussianKernel,
+       ecdf,
+       quantile,
+       value_at_risk,
+       cvar,
+       kernel_weights,
+       kernel_weights!,
+       kish_neff
 
 # Internal source files
 include("types.jl")
-
-"""
-    hello(who::String)
-
-Return "Hello, `who`".
-"""
-hello(who::String) = "Hello, $who"
-
-"""
-    domath(x::Number)
-
-Return `x + 5`.
-"""
-domath(x::Number) = x + 5
+include("ecdf.jl")
+include("risk.jl")
+include("kernels.jl")
 
 end # module EmpiricalRisk
