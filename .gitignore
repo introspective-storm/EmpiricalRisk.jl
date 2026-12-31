@@ -1,0 +1,32 @@
+# Julia package manifests (reusable packages should not track manifests)
+Manifest.toml
+Manifest-v*.toml
+JuliaManifest.toml
+JuliaManifest-v*.toml
+
+# Machine-specific preferences (Preferences.jl)
+LocalPreferences.toml
+JuliaLocalPreferences.toml
+
+# Code coverage and memory allocation tracking
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+*.jl.*.mem
+
+# Documentation build outputs
+docs/build/
+docs/site/
+
+# Package build artifacts
+deps/deps.jl
+deps/build.log
+deps/downloads/
+deps/usr/
+deps/src/
+
+# External environment caches
+.CondaPkg/
+
+# OS metadata
+.DS_Store
